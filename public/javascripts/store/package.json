@@ -90,7 +90,7 @@
     "lib": "."
   },
   "devDependencies": {
-    "uglify-js": "v1.3.4"
+    "uglify-js": "v2.6.0"
   },
   "spm": {
     "main": "store.js"
